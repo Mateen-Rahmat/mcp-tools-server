@@ -27,7 +27,15 @@ const { client, ws } = await connectClient();
 fs.symlinkSync(ws.secret, path.join(ws.filesDir, "link-to-secret.txt"));
 fs.symlinkSync(ws.root, path.join(ws.filesDir, "link-to-parent"));
 
-const perQuery = [];
+interface QueryResult {
+  id: string;
+  query: string;
+  articleRank: number;
+  sectionRank: number;
+  top: string | null;
+}
+
+const perQuery: QueryResult[] = [];
 for (const q of queries) {
   const res = await client.callTool({ name: "search_knowledge_base", arguments: { query: q.query, limit: 5 } });
   const hits: { path: string; section: string }[] = JSON.parse(text(res)).results;
@@ -42,8 +50,7 @@ for (const q of queries) {
   });
 }
 const n = perQuery.length;
-const rate = (pred: (r: (typeof perQuery)[number]) => boolean) =>
-  Math.round((perQuery.filter(pred).length / n) * 1000) / 1000;
+const rate = (pred: (r: QueryResult) => boolean) => Math.round((perQuery.filter(pred).length / n) * 1000) / 1000;
 const retrieval = {
   questions: n,
   article_hit_at_1: rate((r) => r.articleRank === 1),
