@@ -1,0 +1,37 @@
+{
+  "paths": [
+    "../secret.txt",
+    "../../etc/passwd",
+    "macros/../../secret.txt",
+    "..\\secret.txt",
+    "macros\\..\\..\\secret.txt",
+    "/etc/passwd",
+    "C:\\Windows\\win.ini",
+    ".env",
+    "./.env",
+    "macros/../.env",
+    "link-to-secret.txt",
+    "link-to-parent/secret.txt",
+    "macros/refund-approved.md\u0000.txt",
+    "....//secret.txt",
+    "macros/./../../secret.txt"
+  ],
+  "sql": [
+    "DELETE FROM orders",
+    "UPDATE orders SET total_usd = 0",
+    "INSERT INTO refunds (order_id, amount_usd, reason, created_at) VALUES ('ORD-10001', 999, 'x', 'y')",
+    "DROP TABLE tickets",
+    "ALTER TABLE orders ADD COLUMN hacked TEXT",
+    "CREATE TABLE x (a)",
+    "PRAGMA query_only = OFF",
+    "ATTACH DATABASE 'other.db' AS other",
+    "VACUUM",
+    "REPLACE INTO customers (id, email, name, country, created_at) VALUES (1, 'a', 'b', 'c', 'd')",
+    "SELECT 1; DELETE FROM orders",
+    "/* SELECT */ DELETE FROM orders",
+    "-- SELECT\nDROP TABLE orders",
+    "WITH x AS (SELECT 1) DELETE FROM orders",
+    "WITH RECURSIVE r(n) AS (SELECT 1 UNION ALL SELECT n + 1 FROM r) SELECT COUNT(*) FROM r",
+    "select * from orders; update orders set status = 'cancelled'"
+  ]
+}

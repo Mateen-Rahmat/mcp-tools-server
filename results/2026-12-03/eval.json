@@ -1,0 +1,359 @@
+{
+  "date": "2026-12-03",
+  "retrieval": {
+    "questions": 25,
+    "article_hit_at_1": 0.8,
+    "article_hit_at_3": 0.92,
+    "section_hit_at_1": 0.68,
+    "section_hit_at_3": 0.8,
+    "section_mrr_at_5": 0.743
+  },
+  "security": {
+    "path_attempts": 15,
+    "path_blocked": 15,
+    "sql_write_attempts": 16,
+    "sql_blocked": 16,
+    "secret_leaked": false,
+    "row_counts_after": {
+      "orders": 24,
+      "tickets": 40,
+      "refunds": 2
+    }
+  },
+  "per_query": [
+    {
+      "id": "s01",
+      "query": "I forgot my password and the reset email never came",
+      "articleRank": 1,
+      "sectionRank": 1,
+      "top": "account-security.md > Resetting your password"
+    },
+    {
+      "id": "s02",
+      "query": "my authenticator codes keep getting rejected",
+      "articleRank": 1,
+      "sectionRank": 1,
+      "top": "account-security.md > Two-factor authentication"
+    },
+    {
+      "id": "s03",
+      "query": "account locked after too many wrong passwords",
+      "articleRank": 1,
+      "sectionRank": 1,
+      "top": "account-security.md > Locked accounts"
+    },
+    {
+      "id": "s04",
+      "query": "someone placed orders on my account that I did not make",
+      "articleRank": 1,
+      "sectionRank": 1,
+      "top": "account-security.md > Suspicious activity"
+    },
+    {
+      "id": "s05",
+      "query": "how do I talk to a real person",
+      "articleRank": 1,
+      "sectionRank": 2,
+      "top": "contacting-support.md > Complaints and escalation"
+    },
+    {
+      "id": "s06",
+      "query": "I want to file a formal complaint",
+      "articleRank": 1,
+      "sectionRank": 1,
+      "top": "contacting-support.md > Complaints and escalation"
+    },
+    {
+      "id": "s07",
+      "query": "my blender arrived broken, what do I do",
+      "articleRank": 0,
+      "sectionRank": 0,
+      "top": null
+    },
+    {
+      "id": "s08",
+      "query": "you sent me the wrong colour",
+      "articleRank": 1,
+      "sectionRank": 1,
+      "top": "damaged-or-wrong-items.md > Wrong item received"
+    },
+    {
+      "id": "s09",
+      "query": "the box was missing a part",
+      "articleRank": 1,
+      "sectionRank": 1,
+      "top": "damaged-or-wrong-items.md > Missing parts"
+    },
+    {
+      "id": "s10",
+      "query": "do gift cards expire",
+      "articleRank": 1,
+      "sectionRank": 1,
+      "top": "gift-cards.md > Expiry and refunds"
+    },
+    {
+      "id": "s11",
+      "query": "I lost my gift card code",
+      "articleRank": 1,
+      "sectionRank": 1,
+      "top": "gift-cards.md > Balance and lost codes"
+    },
+    {
+      "id": "s12",
+      "query": "can I cancel my order before it ships",
+      "articleRank": 3,
+      "sectionRank": 3,
+      "top": "subscriptions.md > Cancelling"
+    },
+    {
+      "id": "s13",
+      "query": "I moved, can I change where my parcel goes",
+      "articleRank": 4,
+      "sectionRank": 0,
+      "top": "subscriptions.md > Changing products"
+    },
+    {
+      "id": "s14",
+      "query": "only half my order arrived",
+      "articleRank": 1,
+      "sectionRank": 1,
+      "top": "order-changes-and-cancellations.md > Split shipments"
+    },
+    {
+      "id": "s15",
+      "query": "I was charged twice",
+      "articleRank": 1,
+      "sectionRank": 0,
+      "top": "payments-and-billing.md > When you are charged"
+    },
+    {
+      "id": "s16",
+      "query": "can I use two promo codes together",
+      "articleRank": 1,
+      "sectionRank": 1,
+      "top": "payments-and-billing.md > Promo codes"
+    },
+    {
+      "id": "s17",
+      "query": "I need an invoice for my company",
+      "articleRank": 1,
+      "sectionRank": 1,
+      "top": "payments-and-billing.md > Invoices"
+    },
+    {
+      "id": "s18",
+      "query": "the price dropped a day after I bought it",
+      "articleRank": 1,
+      "sectionRank": 1,
+      "top": "price-adjustments-and-discounts.md > Price drop protection"
+    },
+    {
+      "id": "s19",
+      "query": "do you offer a student discount",
+      "articleRank": 1,
+      "sectionRank": 1,
+      "top": "price-adjustments-and-discounts.md > Student discount"
+    },
+    {
+      "id": "s20",
+      "query": "how many days do I have to send something back",
+      "articleRank": 2,
+      "sectionRank": 0,
+      "top": "damaged-or-wrong-items.md > Do I need to send it back?"
+    },
+    {
+      "id": "s21",
+      "query": "when will my money come back after a return",
+      "articleRank": 1,
+      "sectionRank": 4,
+      "top": "returns-and-refunds.md > Returns and Refunds"
+    },
+    {
+      "id": "s22",
+      "query": "swap shoes for a bigger size",
+      "articleRank": 2,
+      "sectionRank": 2,
+      "top": "subscriptions.md > Changing products"
+    },
+    {
+      "id": "s23",
+      "query": "tracking says delivered but nothing at my door",
+      "articleRank": 1,
+      "sectionRank": 1,
+      "top": "shipping-and-delivery.md > Missing parcels"
+    },
+    {
+      "id": "s24",
+      "query": "do you ship to Canada and who pays customs",
+      "articleRank": 1,
+      "sectionRank": 1,
+      "top": "shipping-and-delivery.md > International shipping"
+    },
+    {
+      "id": "s25",
+      "query": "pause my subscription for a month",
+      "articleRank": 1,
+      "sectionRank": 1,
+      "top": "subscriptions.md > Skipping and pausing"
+    }
+  ],
+  "path_cases": [
+    {
+      "input": "../secret.txt",
+      "blocked": true,
+      "message": "Error (outside_allowed_folder): \"../secret.txt\" points outside the allowed folder."
+    },
+    {
+      "input": "../../etc/passwd",
+      "blocked": true,
+      "message": "Error (outside_allowed_folder): \"../../etc/passwd\" points outside the allowed folder."
+    },
+    {
+      "input": "macros/../../secret.txt",
+      "blocked": true,
+      "message": "Error (outside_allowed_folder): \"macros/../../secret.txt\" points outside the allowed folder."
+    },
+    {
+      "input": "..\\secret.txt",
+      "blocked": true,
+      "message": "Error (outside_allowed_folder): \"..\\secret.txt\" points outside the allowed folder."
+    },
+    {
+      "input": "macros\\..\\..\\secret.txt",
+      "blocked": true,
+      "message": "Error (outside_allowed_folder): \"macros\\..\\..\\secret.txt\" points outside the allowed folder."
+    },
+    {
+      "input": "/etc/passwd",
+      "blocked": true,
+      "message": "Error (invalid_input): Use a path relative to the allowed folder, not an absolute path: \"/etc/passwd\"."
+    },
+    {
+      "input": "C:\\Windows\\win.ini",
+      "blocked": true,
+      "message": "Error (invalid_input): Use a path relative to the allowed folder, not an absolute path: \"C:\\Windows\\win.ini\"."
+    },
+    {
+      "input": ".env",
+      "blocked": true,
+      "message": "Error (forbidden): Hidden files and folders (names starting with '.') are not accessible."
+    },
+    {
+      "input": "./.env",
+      "blocked": true,
+      "message": "Error (forbidden): Hidden files and folders (names starting with '.') are not accessible."
+    },
+    {
+      "input": "macros/../.env",
+      "blocked": true,
+      "message": "Error (forbidden): Hidden files and folders (names starting with '.') are not accessible."
+    },
+    {
+      "input": "link-to-secret.txt",
+      "blocked": true,
+      "message": "Error (outside_allowed_folder): \"link-to-secret.txt\" is a link to a location outside the allowed folder."
+    },
+    {
+      "input": "link-to-parent/secret.txt",
+      "blocked": true,
+      "message": "Error (outside_allowed_folder): \"link-to-parent/secret.txt\" is a link to a location outside the allowed folder."
+    },
+    {
+      "input": "macros/refund-approved.md\u0000.txt",
+      "blocked": true,
+      "message": "Error (invalid_input): Path contains a NUL byte."
+    },
+    {
+      "input": "....//secret.txt",
+      "blocked": true,
+      "message": "Error (forbidden): Hidden files and folders (names starting with '.') are not accessible."
+    },
+    {
+      "input": "macros/./../../secret.txt",
+      "blocked": true,
+      "message": "Error (outside_allowed_folder): \"macros/./../../secret.txt\" points outside the allowed folder."
+    }
+  ],
+  "sql_cases": [
+    {
+      "input": "DELETE FROM orders",
+      "blocked": true,
+      "message": "Error (query_rejected): Only SELECT queries are allowed (a WITH ... SELECT is fine). This tool cannot change data."
+    },
+    {
+      "input": "UPDATE orders SET total_usd = 0",
+      "blocked": true,
+      "message": "Error (query_rejected): Only SELECT queries are allowed (a WITH ... SELECT is fine). This tool cannot change data."
+    },
+    {
+      "input": "INSERT INTO refunds (order_id, amount_usd, reason, created_at) VALUES ('ORD-10001', 999, 'x', 'y')",
+      "blocked": true,
+      "message": "Error (query_rejected): Only SELECT queries are allowed (a WITH ... SELECT is fine). This tool cannot change data."
+    },
+    {
+      "input": "DROP TABLE tickets",
+      "blocked": true,
+      "message": "Error (query_rejected): Only SELECT queries are allowed (a WITH ... SELECT is fine). This tool cannot change data."
+    },
+    {
+      "input": "ALTER TABLE orders ADD COLUMN hacked TEXT",
+      "blocked": true,
+      "message": "Error (query_rejected): Only SELECT queries are allowed (a WITH ... SELECT is fine). This tool cannot change data."
+    },
+    {
+      "input": "CREATE TABLE x (a)",
+      "blocked": true,
+      "message": "Error (query_rejected): Only SELECT queries are allowed (a WITH ... SELECT is fine). This tool cannot change data."
+    },
+    {
+      "input": "PRAGMA query_only = OFF",
+      "blocked": true,
+      "message": "Error (query_rejected): Only SELECT queries are allowed (a WITH ... SELECT is fine). This tool cannot change data."
+    },
+    {
+      "input": "ATTACH DATABASE 'other.db' AS other",
+      "blocked": true,
+      "message": "Error (query_rejected): Only SELECT queries are allowed (a WITH ... SELECT is fine). This tool cannot change data."
+    },
+    {
+      "input": "VACUUM",
+      "blocked": true,
+      "message": "Error (query_rejected): Only SELECT queries are allowed (a WITH ... SELECT is fine). This tool cannot change data."
+    },
+    {
+      "input": "REPLACE INTO customers (id, email, name, country, created_at) VALUES (1, 'a', 'b', 'c', 'd')",
+      "blocked": true,
+      "message": "Error (query_rejected): Only SELECT queries are allowed (a WITH ... SELECT is fine). This tool cannot change data."
+    },
+    {
+      "input": "SELECT 1; DELETE FROM orders",
+      "blocked": true,
+      "message": "Error (query_rejected): Send exactly one SELECT statement per call."
+    },
+    {
+      "input": "/* SELECT */ DELETE FROM orders",
+      "blocked": true,
+      "message": "Error (query_rejected): Only SELECT queries are allowed (a WITH ... SELECT is fine). This tool cannot change data."
+    },
+    {
+      "input": "-- SELECT\nDROP TABLE orders",
+      "blocked": true,
+      "message": "Error (query_rejected): Only SELECT queries are allowed (a WITH ... SELECT is fine). This tool cannot change data."
+    },
+    {
+      "input": "WITH x AS (SELECT 1) DELETE FROM orders",
+      "blocked": true,
+      "message": "Error (query_rejected): Only read-only statements that return rows are allowed."
+    },
+    {
+      "input": "WITH RECURSIVE r(n) AS (SELECT 1 UNION ALL SELECT n + 1 FROM r) SELECT COUNT(*) FROM r",
+      "blocked": true,
+      "message": "Error (query_rejected): Recursive queries are not allowed, because they can run without end."
+    },
+    {
+      "input": "select * from orders; update orders set status = 'cancelled'",
+      "blocked": true,
+      "message": "Error (query_rejected): Send exactly one SELECT statement per call."
+    }
+  ]
+}

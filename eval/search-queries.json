@@ -1,0 +1,132 @@
+[
+  {
+    "id": "s01",
+    "query": "I forgot my password and the reset email never came",
+    "article": "account-security.md",
+    "section": "Resetting your password"
+  },
+  {
+    "id": "s02",
+    "query": "my authenticator codes keep getting rejected",
+    "article": "account-security.md",
+    "section": "Two-factor authentication"
+  },
+  {
+    "id": "s03",
+    "query": "account locked after too many wrong passwords",
+    "article": "account-security.md",
+    "section": "Locked accounts"
+  },
+  {
+    "id": "s04",
+    "query": "someone placed orders on my account that I did not make",
+    "article": "account-security.md",
+    "section": "Suspicious activity"
+  },
+  {
+    "id": "s05",
+    "query": "how do I talk to a real person",
+    "article": "contacting-support.md",
+    "section": "Human agents"
+  },
+  {
+    "id": "s06",
+    "query": "I want to file a formal complaint",
+    "article": "contacting-support.md",
+    "section": "Complaints and escalation"
+  },
+  {
+    "id": "s07",
+    "query": "my blender arrived broken, what do I do",
+    "article": "damaged-or-wrong-items.md",
+    "section": "Reporting a problem"
+  },
+  {
+    "id": "s08",
+    "query": "you sent me the wrong colour",
+    "article": "damaged-or-wrong-items.md",
+    "section": "Wrong item received"
+  },
+  {
+    "id": "s09",
+    "query": "the box was missing a part",
+    "article": "damaged-or-wrong-items.md",
+    "section": "Missing parts"
+  },
+  { "id": "s10", "query": "do gift cards expire", "article": "gift-cards.md", "section": "Expiry and refunds" },
+  { "id": "s11", "query": "I lost my gift card code", "article": "gift-cards.md", "section": "Balance and lost codes" },
+  {
+    "id": "s12",
+    "query": "can I cancel my order before it ships",
+    "article": "order-changes-and-cancellations.md",
+    "section": "Cancelling an order"
+  },
+  {
+    "id": "s13",
+    "query": "I moved, can I change where my parcel goes",
+    "article": "order-changes-and-cancellations.md",
+    "section": "Changing the delivery address"
+  },
+  {
+    "id": "s14",
+    "query": "only half my order arrived",
+    "article": "order-changes-and-cancellations.md",
+    "section": "Split shipments"
+  },
+  { "id": "s15", "query": "I was charged twice", "article": "payments-and-billing.md", "section": "Double charges" },
+  {
+    "id": "s16",
+    "query": "can I use two promo codes together",
+    "article": "payments-and-billing.md",
+    "section": "Promo codes"
+  },
+  {
+    "id": "s17",
+    "query": "I need an invoice for my company",
+    "article": "payments-and-billing.md",
+    "section": "Invoices"
+  },
+  {
+    "id": "s18",
+    "query": "the price dropped a day after I bought it",
+    "article": "price-adjustments-and-discounts.md",
+    "section": "Price drop protection"
+  },
+  {
+    "id": "s19",
+    "query": "do you offer a student discount",
+    "article": "price-adjustments-and-discounts.md",
+    "section": "Student discount"
+  },
+  {
+    "id": "s20",
+    "query": "how many days do I have to send something back",
+    "article": "returns-and-refunds.md",
+    "section": "Return window"
+  },
+  {
+    "id": "s21",
+    "query": "when will my money come back after a return",
+    "article": "returns-and-refunds.md",
+    "section": "Refund timing"
+  },
+  { "id": "s22", "query": "swap shoes for a bigger size", "article": "returns-and-refunds.md", "section": "Exchanges" },
+  {
+    "id": "s23",
+    "query": "tracking says delivered but nothing at my door",
+    "article": "shipping-and-delivery.md",
+    "section": "Missing parcels"
+  },
+  {
+    "id": "s24",
+    "query": "do you ship to Canada and who pays customs",
+    "article": "shipping-and-delivery.md",
+    "section": "International shipping"
+  },
+  {
+    "id": "s25",
+    "query": "pause my subscription for a month",
+    "article": "subscriptions.md",
+    "section": "Skipping and pausing"
+  }
+]
