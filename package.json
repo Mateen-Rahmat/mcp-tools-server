@@ -1,0 +1,47 @@
+{
+  "name": "mcp-tools-server",
+  "version": "0.1.0",
+  "description": "Read-only MCP server for support teams: help-centre search and summaries, a sandboxed file folder, and SELECT-only SQL over orders and tickets.",
+  "license": "MIT",
+  "author": "Mateen Rahmat",
+  "type": "module",
+  "bin": {
+    "mcp-tools-server": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "data/kb",
+    "data/files"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json && npm run seed",
+    "seed": "tsx scripts/seed.ts",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "demo": "tsx scripts/demo.ts",
+    "eval": "tsx eval/run.ts",
+    "lint": "eslint . && prettier --check .",
+    "format": "prettier --write ."
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "better-sqlite3": "^12.11.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/node": "^22.20.7",
+    "eslint": "^9.39.5",
+    "prettier": "^3.10.2",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.74.0",
+    "vitest": "^5.1.2"
+  }
+}

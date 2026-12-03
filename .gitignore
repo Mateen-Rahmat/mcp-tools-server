@@ -1,0 +1,8 @@
+node_modules/
+dist/
+coverage/
+data/support.db
+*.log
+.env
+.env.*
+!.env.example
